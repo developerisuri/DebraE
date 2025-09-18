@@ -1,0 +1,9 @@
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\bin\Debug\BusinessOperation.dll
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\bin\Debug\BusinessOperation.pdb
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\bin\Debug\DataAccess.dll
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\bin\Debug\DataAccess.pdb
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\obj\Debug\BusinessOperation.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\obj\Debug\BusinessOperation.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\obj\Debug\Business.6E640CEA.Up2Date
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\obj\Debug\BusinessOperation.dll
+C:\Users\LENOVO\source\repos\Debra\BusinessOperation\obj\Debug\BusinessOperation.pdb

@@ -1,0 +1,39 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Debra.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Debra_localhost_Entry" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/Entry.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost1_Register" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/Register.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost2_Ticket" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/Ticket.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost3_Customer" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/Customer.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost4_ViewAll" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/ViewAll.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost5_ViewAllSales1" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/ViewAllSales.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost6_TicketView" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/TicketView.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost9_EventCommission" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/EventCommission.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost10_AdminLogin1" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/AdminLogin.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost7_TicketView2" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/TicketView2.asmx</Value>
+    </Setting>
+    <Setting Name="Debra_localhost8_ViewPartnerSales" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:62713/ViewPartnerSales.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
